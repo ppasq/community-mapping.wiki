@@ -8,3 +8,5 @@ This project uses Transifex to localize their content. If you want to contribute
 5. Select a language to get started.
 6. Select the resource you want to translate.
 7. Select the string you want to translate.
+
+The Open Cities Guide pages are written in [Markdown](https://en.wikipedia.org/wiki/Markdown) therefore some strings might include some markup language.
