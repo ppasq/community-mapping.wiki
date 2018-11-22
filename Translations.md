@@ -1,0 +1,1 @@
+# How to translate the Open Cities Guide
