@@ -1,1 +1,1 @@
-# How to translate the Open Cities Guide
+# Welcome to the Open Cities Guide Wiki.
