@@ -11,4 +11,4 @@ Publishing your API documentation couldn't be more simple.
 
 NOTE: Using the git way, you should not make changes to your repo on github.com for example.
 
-Done! Your changes should now be live on http://yourusername.github.io/slate, and the main branch should be updated with your edited markdown. Note that if this is your first time publishing Slate, it can sometimes take ten minutes or so before your content is available online. It can also take a moment even if it's not the first time.
+Done! Your changes should now be live on http://ppasq.github.io/community-mapping, and the main branch should be updated with your edited markdown. Note that if this is your first time publishing Slate, it can sometimes take ten minutes or so before your content is available online. It can also take a moment even if it's not the first time.
